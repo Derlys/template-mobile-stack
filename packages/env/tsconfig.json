@@ -1,0 +1,3 @@
+{
+  "extends": "@template-mobile-stack/config/tsconfig.base.json"
+}

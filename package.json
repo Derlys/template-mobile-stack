@@ -1,0 +1,37 @@
+{
+  "name": "template-mobile-stack",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "check-types": "turbo check-types",
+    "dev:native": "turbo -F native dev",
+    "dev:web": "turbo -F web dev",
+    "db:push": "turbo -F @template-mobile-stack/db db:push",
+    "db:studio": "turbo -F @template-mobile-stack/db db:studio",
+    "db:generate": "turbo -F @template-mobile-stack/db db:generate",
+    "db:migrate": "turbo -F @template-mobile-stack/db db:migrate",
+    "db:local": "turbo -F @template-mobile-stack/db db:local",
+    "check": "biome check --write .",
+    "ruler:apply": "pnpm dlx @intellectronica/ruler@latest apply --local-only"
+  },
+  "dependencies": {
+    "@template-mobile-stack/env": "workspace:*",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.2.0",
+    "@template-mobile-stack/config": "workspace:*",
+    "@types/node": "^22.13.14",
+    "lefthook": "^2.0.13",
+    "turbo": "^2.6.3",
+    "typescript": "catalog:"
+  },
+  "packageManager": "pnpm@10.10.0"
+}

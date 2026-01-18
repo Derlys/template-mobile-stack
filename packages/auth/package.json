@@ -1,0 +1,27 @@
+{
+  "name": "@template-mobile-stack/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@better-auth/expo": "catalog:",
+    "@polar-sh/better-auth": "catalog:",
+    "@polar-sh/sdk": "^0.42.2",
+    "@template-mobile-stack/db": "workspace:*",
+    "@template-mobile-stack/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@template-mobile-stack/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}

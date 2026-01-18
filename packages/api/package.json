@@ -1,0 +1,30 @@
+{
+  "name": "@template-mobile-stack/api",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@orpc/client": "catalog:",
+    "@orpc/openapi": "catalog:",
+    "@orpc/server": "catalog:",
+    "@orpc/zod": "catalog:",
+    "@prisma/client": "catalog:",
+    "@template-mobile-stack/auth": "workspace:*",
+    "@template-mobile-stack/db": "workspace:*",
+    "@template-mobile-stack/env": "workspace:*",
+    "dotenv": "catalog:",
+    "next": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@template-mobile-stack/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}
