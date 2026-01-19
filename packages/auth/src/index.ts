@@ -26,7 +26,7 @@ export const auth = betterAuth({
         checkout({
           products: [
             {
-              productId: "your-product-id",
+              productId: "b02f21f3-b298-45cb-a9a3-5531a83825af",
               slug: "pro",
             },
           ],
